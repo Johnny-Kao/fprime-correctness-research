@@ -26,7 +26,7 @@
     </tr>
     <tr>
       <th scope="row">Date:</th>
-      <td>2026-12-09 05:27:14</td>
+      <td>2026-12-10 09:19:39</td>
     </tr>
   </table>
 </div>
@@ -78,7 +78,7 @@
     <tr><td><a href="#l74">Drv::UdpSocket::getRecvPort() (line 74)</a></td><td>not called</td><td>0.0%</td></tr>
     <tr><td><a href="#l266">Drv::UdpSocket::handleZeroReturn() (line 266)</a></td><td>called 3 times</td><td>100.0%</td></tr>
     <tr><td><a href="#l103">Drv::UdpSocket::openProtocol(Drv::SocketDescriptor&amp;) (line 103)</a></td><td>called 1037 times</td><td>82.0%</td></tr>
-    <tr><td><a href="#l209">Drv::UdpSocket::recvProtocol(Drv::SocketDescriptor const&amp;, unsigned char*, unsigned long) (line 209)</a></td><td>called 641 times</td><td>88.0%</td></tr>
+    <tr><td><a href="#l209">Drv::UdpSocket::recvProtocol(Drv::SocketDescriptor const&amp;, unsigned char*, unsigned long) (line 209)</a></td><td>called 642 times</td><td>88.0%</td></tr>
     <tr><td><a href="#l233">Drv::UdpSocket::send(Drv::SocketDescriptor const&amp;, unsigned char const*, unsigned long) (line 233)</a></td><td>called 632 times</td><td>68.0%</td></tr>
     <tr><td><a href="#l191">Drv::UdpSocket::sendProtocol(Drv::SocketDescriptor const&amp;, unsigned char const*, unsigned long) (line 191)</a></td><td>called 631 times</td><td>79.0%</td></tr>
     <tr><td><a href="#l29">Drv::UdpSocket::~UdpSocket() (line 29)</a></td><td>called 832 times</td><td>100.0%</td></tr>
@@ -1737,7 +1737,7 @@
       <td class="lineno"><a id="l209" href="#l209">209</a></td>
       <td class="linebranch">
       </td>
-      <td class="linecount coveredLine">641</td>
+      <td class="linecount coveredLine">642</td>
       <td class="src coveredLine"><span class="n">FwSignedSizeType</span><span class="w"> </span><span class="nf">UdpSocket::recvProtocol</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">SocketDescriptor</span><span class="o">&amp;</span><span class="w"> </span><span class="n">socketDescriptor</span><span class="p">,</span></td>
     </tr>
     <tr class="source-line">
@@ -1758,14 +1758,14 @@
       <td class="lineno"><a id="l212" href="#l212">212</a></td>
       <td class="linebranch">
       </td>
-      <td class="linecount coveredLine">641</td>
+      <td class="linecount coveredLine">642</td>
       <td class="src coveredLine"><span class="w">    </span><span class="n">FW_ASSERT</span><span class="p">(</span><span class="k">this</span><span class="o">-&gt;</span><span class="n">m_addr_recv</span><span class="p">.</span><span class="n">sin_family</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span><span class="w">  </span><span class="c1">// Make sure the address was previously setup</span></td>
     </tr>
     <tr class="source-line">
       <td class="lineno"><a id="l213" href="#l213">213</a></td>
       <td class="linebranch">
       </td>
-      <td class="linecount coveredLine">641</td>
+      <td class="linecount coveredLine">642</td>
       <td class="src coveredLine"><span class="w">    </span><span class="n">FW_ASSERT</span><span class="p">(</span><span class="n">socketDescriptor</span><span class="p">.</span><span class="n">fd</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span><span class="w">           </span><span class="c1">// File descriptor should be valid</span></td>
     </tr>
     <tr class="source-line">
