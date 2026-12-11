@@ -143,7 +143,7 @@ googletest/googletest/include/gtest/internal/gtest-internal.h
 googletest/googletest/include/gtest/internal/gtest-param-util.h
                                              151     138    91%   325-326,344,350,354-355,389,584,588,610-611,710-711
 googletest/googletest/include/gtest/internal/gtest-port.h
-                                              15       9    60%   904,910-911,1065-1066,2102
+                                              15       8    53%   904,910-911,967,1065-1066,2102
 Os/ConditionVariableInterface.hpp              6       6   100%
 Os/Console.cpp                                42      39    92%   39-41
 Os/Console.hpp                                 2       2   100%
@@ -378,7 +378,7 @@ Svc/FileUplink/FileUplink.cpp                135     122    90%   47-49,59-61,70
 Svc/FileUplink/FileUplink.hpp                 21      21   100%
 Svc/FileUplink/Warnings.cpp                   29      29   100%
 Svc/FileWorker/FileWorker.cpp                342     306    89%   85-88,191-194,289,291-294,296-298,300,303-304,306-308,359,370,460,479-480,512,531-534,583-586
-Svc/FprimeDeframer/FprimeDeframer.cpp         54      54   100%
+Svc/FprimeDeframer/FprimeDeframer.cpp         54      53    98%   77
 Svc/FprimeFramer/FprimeFramer.cpp             41      41   100%
 Svc/FprimeRouter/FprimeRouter.cpp             57      55    96%   48,68
 Svc/FpySequencer/FpySequencer.cpp            269     217    80%   269-271,352-355,435-437,471,473-479,482,484-486,488-495,498,500-506,509-516,526-529,542-543
@@ -447,5 +447,5 @@ Utils/TokenBucket.cpp                         54      54   100%
 Utils/Types/CircularBuffer.cpp               146     128    87%   87,89-93,95-96,179,181-184,186-190
 Utils/Types/Queue.cpp                        104      95    91%   48,54,74,80,121,143,148,189-190
 ------------------------------------------------------------------------------
-TOTAL                                      26397   22575    85%
+TOTAL                                      26397   22573    85%
 ------------------------------------------------------------------------------
