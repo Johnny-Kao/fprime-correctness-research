@@ -1,14 +1,13 @@
 {
   "schema": 1,
   "artifact": "sdd",
-  "generated_at": "2026-12-16T09:24:04Z",
+  "generated_at": "2026-12-17T01:40:11Z",
   "ref": "devel",
   "commit": "77101cb40e05588d7d1e9f8ae73c88e74a01c32a",
-  "tier": "platinum",
+  "tier": "gold",
   "has_sdd": true,
   "sections": 18,
-  "filled_sections": 12,
-  "prose_words": 834,
+  "filled_sections": 18,
   "placeholder_hits": 0,
   "table_kinds": [
     "events",
@@ -16,7 +15,15 @@
     "ports"
   ],
   "declared_kinds": [
-    "events"
+    "events",
+    "ports"
+  ],
+  "missing": [
+    "ground interface section",
+    "example uses section",
+    "idiosyncrasies section",
+    "tests section",
+    "idiosyncrasies table"
   ],
   "rendered_url": "https://fprime.jpl.nasa.gov/devel/Drv/LinuxGpioDriver/docs/sdd/",
   "doxygen": [

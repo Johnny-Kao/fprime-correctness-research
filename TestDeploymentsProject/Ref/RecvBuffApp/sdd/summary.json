@@ -1,14 +1,13 @@
 {
   "schema": 1,
   "artifact": "sdd",
-  "generated_at": "2026-12-16T09:24:04Z",
+  "generated_at": "2026-12-17T01:40:11Z",
   "ref": "devel",
   "commit": "77101cb40e05588d7d1e9f8ae73c88e74a01c32a",
-  "tier": "bronze",
+  "tier": "silver",
   "has_sdd": true,
   "sections": 9,
-  "filled_sections": 0,
-  "prose_words": 31,
+  "filled_sections": 6,
   "placeholder_hits": 0,
   "table_kinds": [],
   "declared_kinds": [
@@ -16,6 +15,17 @@
     "parameters",
     "ports",
     "telemetry"
+  ],
+  "missing": [
+    "ports table",
+    "ground interface section",
+    "example uses section",
+    "idiosyncrasies section",
+    "tests section",
+    "telemetry table",
+    "events table",
+    "parameters table",
+    "idiosyncrasies table"
   ],
   "rendered_url": "https://fprime.jpl.nasa.gov/devel/TestDeploymentsProject/Ref/RecvBuffApp/docs/sdd/",
   "doxygen": [

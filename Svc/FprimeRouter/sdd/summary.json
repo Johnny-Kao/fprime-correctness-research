@@ -1,19 +1,29 @@
 {
   "schema": 1,
   "artifact": "sdd",
-  "generated_at": "2026-12-16T09:24:04Z",
+  "generated_at": "2026-12-17T01:40:11Z",
   "ref": "devel",
   "commit": "77101cb40e05588d7d1e9f8ae73c88e74a01c32a",
-  "tier": "gold",
+  "tier": "silver",
   "has_sdd": true,
   "sections": 6,
-  "filled_sections": 4,
-  "prose_words": 400,
+  "filled_sections": 6,
   "placeholder_hits": 0,
-  "table_kinds": [],
+  "table_kinds": [
+    "ports"
+  ],
   "declared_kinds": [
     "events",
     "ports"
+  ],
+  "missing": [
+    "design section",
+    "ground interface section",
+    "example uses section",
+    "idiosyncrasies section",
+    "tests section",
+    "events table",
+    "idiosyncrasies table"
   ],
   "rendered_url": "https://fprime.jpl.nasa.gov/devel/Svc/FprimeRouter/docs/sdd/",
   "doxygen": [
