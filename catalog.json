@@ -3,7 +3,7 @@
   "ref": "devel",
   "ref_type": "branch",
   "commit": "77101cb40e05588d7d1e9f8ae73c88e74a01c32a",
-  "generated_at": "2026-12-17T01:40:11Z",
+  "generated_at": "2026-12-17T01:44:29Z",
   "thresholds": {
     "platinum": 95.0,
     "gold": 90.0,
@@ -56,7 +56,7 @@
         "low": 9
       },
       "worst": "medium",
-      "tier": "bronze",
+      "tier": "gold",
       "dismissed": 0,
       "label": "Static Analysis (Security) [CodeQL]",
       "report": "codeql/index.html",
@@ -4959,7 +4959,7 @@
             "low": 1
           },
           "worst": "low",
-          "tier": "silver",
+          "tier": "gold",
           "dismissed": 0,
           "label": "Static Analysis (Security) [CodeQL]",
           "report": "Os/codeql/index.html",
@@ -5121,7 +5121,7 @@
             "low": 0
           },
           "worst": "medium",
-          "tier": "bronze",
+          "tier": "gold",
           "dismissed": 0,
           "label": "Static Analysis (Security) [CodeQL]",
           "report": "Os/Generic/codeql/index.html",
@@ -5562,7 +5562,7 @@
             "low": 1
           },
           "worst": "low",
-          "tier": "silver",
+          "tier": "gold",
           "dismissed": 0,
           "label": "Static Analysis (Security) [CodeQL]",
           "report": "Svc/ActiveRateGroup/codeql/index.html",
@@ -6840,7 +6840,7 @@
             "low": 0
           },
           "worst": "medium",
-          "tier": "bronze",
+          "tier": "gold",
           "dismissed": 0,
           "label": "Static Analysis (Security) [CodeQL]",
           "report": "Svc/Ccsds/CfdpManager/codeql/index.html",
@@ -8511,7 +8511,7 @@
             "low": 2
           },
           "worst": "low",
-          "tier": "silver",
+          "tier": "gold",
           "dismissed": 0,
           "label": "Static Analysis (Security) [CodeQL]",
           "report": "Svc/ComLoggerDp/codeql/index.html",
@@ -8976,7 +8976,7 @@
             "low": 1
           },
           "worst": "low",
-          "tier": "silver",
+          "tier": "gold",
           "dismissed": 0,
           "label": "Static Analysis (Security) [CodeQL]",
           "report": "Svc/DpCatalog/codeql/index.html",
@@ -10335,7 +10335,7 @@
             "low": 2
           },
           "worst": "low",
-          "tier": "silver",
+          "tier": "gold",
           "dismissed": 0,
           "label": "Static Analysis (Security) [CodeQL]",
           "report": "Svc/FpySequencer/codeql/index.html",
@@ -11067,7 +11067,7 @@
             "low": 1
           },
           "worst": "low",
-          "tier": "silver",
+          "tier": "gold",
           "dismissed": 0,
           "label": "Static Analysis (Security) [CodeQL]",
           "report": "Svc/PassiveRateGroup/codeql/index.html",
